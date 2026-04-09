@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+.slick-arrow {
+    display: none !important;
+}
+.slick-dots{
+    margin-bottom: 50px !important;
+}
+.slick-dots li button:before {
+  font-size: 13px !important;
+}
